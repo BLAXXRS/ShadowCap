@@ -5,7 +5,9 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D6?style=flat-square&logo=windows)
 ![Framework](https://img.shields.io/badge/Runtime-.NET%20Framework%204.8%20WPF-512BD4?style=flat-square)
 ![Capture](https://img.shields.io/badge/Capture-Windows%20Graphics%20Capture%20%2B%20NVENC-76B900?style=flat-square&logo=nvidia)
-![Binary](https://img.shields.io/badge/Executable-~136%20KB-16A34A?style=flat-square)
+![Binary](https://img.shields.io/badge/Executable-~138%20KB-16A34A?style=flat-square)
+
+![ShadowCap Overlay](assets/preview.png)
 
 ShadowCap runs silently in the Windows system tray and opens a translucent dark overlay (`Alt+Z`) for hardware-accelerated recording, rolling **Instant Replay** buffering, native **WASAPI** system + microphone audio mixing, screenshots, and instant clip trimming — without heavy web runtimes or external virtual audio drivers.
 
